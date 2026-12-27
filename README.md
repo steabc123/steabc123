@@ -20,9 +20,9 @@ Here are some ideas to get you started:
 
 [//]: # (![Top Langs]&#40;https://github-readme-stats.vercel.app/api/top-langs/?username=steabc123&theme=merko&#41;)
 
-![Top Languages](https://ghstats.dev/api/langs?username=steabc123&layout=bar)
+[//]: # (![Top Languages]&#40;https://ghstats.dev/api/langs?username=steabc123&layout=bar&#41;)
 
-[//]: # (![Top Languages]&#40;https://ghstats.dev/api/langs?username=steabc123&layout=stacked&#41;)
+![Top Languages](https://ghstats.dev/api/langs?username=steabc123&layout=stacked)
 
 <p align="center">
     <!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
@@ -69,6 +69,7 @@ Here are some ideas to get you started:
 ## 宠物石墩子
 <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
 <img src="https://stone.professorlee.work/api/stone/steabc123/steabc123" alt="Stone Badge">
-<img src="https://stonebadge.pages.dev/api/stone/steabc123/steabc123" alt="Stone Badge">
+
+[//]: # (<img src="https://stonebadge.pages.dev/api/stone/steabc123/steabc123" alt="Stone Badge">)
 </div>
 
